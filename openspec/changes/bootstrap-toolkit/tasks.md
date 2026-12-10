@@ -12,3 +12,8 @@
 
 - [x] 3.1 Revisar que los documentos enlazados existan y tengan contenido.
 - [ ] 3.2 Validar el cambio mediante la CLI de OpenSpec y archivarlo.
+
+## 4. Refinamiento de la plantilla GDD
+
+- [ ] 4.1 Actualizar el GDD con las once secciones aprobadas y descripciones de cada apartado.
+- [ ] 4.2 Verificar estructura, neutralidad de género y separación de responsabilidades.
