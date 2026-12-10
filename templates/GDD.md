@@ -50,14 +50,14 @@
 
 *¿Qué secuencia de acciones, resultados y recompensas se repite durante el juego? Explica por qué el jugador querría repetirla.*
 
-<!-- Ejemplo de diagrama opcional (adaptar al juego):
+*Ejemplo de diagrama opcional (adaptar al juego):*
+
 ```mermaid
 flowchart LR
     A[Acción] --> B[Resultado]
     B --> C[Recompensa]
     C --> A
 ```
--->
 
 ### 2.4. Flujo de juego
 
