@@ -28,7 +28,25 @@
 
 ### 1.4. Pilares de diseño
 
-*Define los principios fundamentales que deben guiar las decisiones de diseño. Prioriza aquellos que permitan decidir qué incluir o descartar.*
+*Los pilares de diseño son los principios que definen la identidad del juego y que deben respetarse al diseñar sus mecánicas, contenido y experiencia. Sirven para evaluar nuevas ideas y resolver conflictos entre decisiones de diseño. No son una lista de funcionalidades, sino criterios que explican por qué unas decisiones encajan con el juego y otras no.*
+
+*Define entre tres y cinco pilares. Para cada uno, indica qué experiencia quieres proteger, cómo se traduce en decisiones concretas y qué propuestas quedarían fuera por contradecirlo.*
+
+**Ejemplos orientativos (no obligatorios):**
+
+| Pilar | Qué significa | Implicación en el diseño |
+| --- | --- | --- |
+| Experimentación sin castigo | El jugador debe sentirse libre de probar ideas. | Permitir deshacer decisiones y evitar penalizaciones irreversibles por experimentar. |
+| Decisiones con consecuencias | Las elecciones deben tener un impacto perceptible. | Ofrecer alternativas con ventajas y costes distintos; evitar elecciones cuyo resultado sea siempre idéntico. |
+| Dominio mediante la práctica | El progreso debe reflejar lo que aprende el jugador. | Introducir desafíos que aprovechen habilidades adquiridas, en lugar de depender exclusivamente de mejoras numéricas. |
+
+**Pilares del juego:**
+
+| Pilar | Experiencia que protege | Decisiones que favorece | Decisiones que evita |
+| --- | --- | --- | --- |
+| [Nombre] | | | |
+
+*Prueba de utilidad: ante una nueva propuesta, ¿puedes explicar qué pilares refuerza o contradice? Si el principio no ayuda a tomar decisiones, reformúlalo.*
 
 ### 1.5. Referencias y diferenciación
 
