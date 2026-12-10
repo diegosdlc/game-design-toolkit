@@ -5,6 +5,7 @@ Centralizar las plantillas de Games of Tag y establecer un flujo reutilizable de
 ## What Changes
 
 - Incorporar GDD, TDD, Art Bible y Game Pitch.
+- Estructurar el GDD genérico en once secciones con instrucciones breves, eliminar redundancias y permitir omitir apartados no aplicables.
 - Definir convenciones de documentación visual y uso de OpenSpec.
 - Documentar el proceso de adopción en nuevos proyectos.
 
