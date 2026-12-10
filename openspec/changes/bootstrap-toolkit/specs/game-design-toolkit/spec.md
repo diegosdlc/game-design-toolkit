@@ -21,3 +21,15 @@ El toolkit SHALL definir el flujo OpenSpec como estándar para nuevos repositori
 - **WHEN** se propone una funcionalidad
 - **THEN** se documentan sus requisitos y criterios de aceptación antes de implementar
 - **AND** se verifica la implementación y se archiva el cambio cuando esté completado
+
+### Requirement: GDD genérico y orientativo
+El GDD SHALL incluir once secciones: visión del juego, gameplay, mecánicas y sistemas, mundo y ambientación, narrativa, personajes y entidades, diseño de contenido, interfaz y experiencia de usuario, dirección artística, alcance y validación. Cada sección y subsección SHALL incluir una explicación breve de su finalidad. La plantilla SHALL ser independiente del género, plataforma y motor, y permitir eliminar o marcar como no aplicables los apartados innecesarios.
+
+#### Scenario: Completar un GDD para cualquier género
+- **WHEN** se copia la plantilla a un nuevo juego
+- **THEN** cada apartado orienta al autor sobre qué información aportar
+- **AND** los sistemas, contenidos y entidades se adaptan al juego sin presuponer mecánicas obligatorias
+
+#### Scenario: Mantener documentos especializados
+- **WHEN** una decisión requiere detalle artístico, técnico o requisitos verificables
+- **THEN** el GDD resume la intención de diseño y referencia el documento especializado correspondiente sin duplicar su contenido normativo
