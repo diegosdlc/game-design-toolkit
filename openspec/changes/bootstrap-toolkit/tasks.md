@@ -15,5 +15,5 @@
 
 ## 4. Refinamiento de la plantilla GDD
 
-- [ ] 4.1 Actualizar el GDD con las once secciones aprobadas y descripciones de cada apartado.
-- [ ] 4.2 Verificar estructura, neutralidad de género y separación de responsabilidades.
+- [x] 4.1 Actualizar el GDD con las once secciones aprobadas y descripciones de cada apartado.
+- [x] 4.2 Verificar estructura, neutralidad de género y separación de responsabilidades.
