@@ -11,7 +11,7 @@ Repositorio central de documentación reutilizable para videojuegos de Games of 
 ## Decisions
 
 - Markdown compatible con GitHub y rutas relativas a imágenes.
-- Cada juego copia las plantillas a su propio repositorio y registra su procedencia.
+- Las plantillas residen en `design-docs/`; cada juego las copia a la carpeta `design-docs/` de su propio repositorio y registra su procedencia.
 - El GDD recoge intención de diseño; OpenSpec recoge requisitos verificables.
 - Las plantillas se escriben en español inicialmente.
 - El GDD contiene once secciones acordadas: visión, gameplay, mecánicas y sistemas, mundo y ambientación, narrativa, personajes y entidades, diseño de contenido, interfaz y experiencia de usuario, dirección artística, alcance y validación.

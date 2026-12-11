@@ -1,11 +1,11 @@
 ## ADDED Requirements
 
 ### Requirement: Plantillas reutilizables
-El toolkit SHALL proporcionar plantillas Markdown independientes para GDD, TDD, Art Bible y Game Pitch.
+El toolkit SHALL proporcionar plantillas Markdown independientes para GDD, TDD, Art Bible y Game Pitch en `design-docs/`.
 
 #### Scenario: Iniciar un videojuego
 - **WHEN** se crea un nuevo proyecto de videojuego
-- **THEN** se pueden copiar las plantillas necesarias sin arrastrar información de otros juegos
+- **THEN** se pueden copiar las plantillas necesarias a `design-docs/` del nuevo repositorio sin arrastrar información de otros juegos
 
 ### Requirement: Documentación visual versionada
 El toolkit SHALL documentar el uso de imágenes con rutas relativas y recursos versionados.

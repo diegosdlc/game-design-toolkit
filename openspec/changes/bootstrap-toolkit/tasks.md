@@ -17,3 +17,8 @@
 
 - [x] 4.1 Actualizar el GDD con las once secciones aprobadas y descripciones de cada apartado.
 - [x] 4.2 Verificar estructura, neutralidad de género y separación de responsabilidades.
+
+## 5. Convención de directorio
+
+- [x] 5.1 Renombrar `templates/` a `design-docs/` y conservar sus cuatro documentos.
+- [x] 5.2 Actualizar enlaces y directrices de adopción.

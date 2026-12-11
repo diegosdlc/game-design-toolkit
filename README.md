@@ -6,10 +6,10 @@ Repositorio de referencia de Games of Tag para iniciar y documentar videojuegos.
 
 | Documento | Uso |
 | --- | --- |
-| [Game Design Document](templates/GDD.md) | Diseño del juego y sus sistemas. |
-| [Technical Design Document](templates/TechnicalDesignDocument.md) | Arquitectura y decisiones técnicas. |
-| [Art Bible](templates/ArtBible.md) | Dirección artística y audiovisual. |
-| [Game Pitch](templates/GamePitch.md) | Presentación breve del concepto. |
+| [Game Design Document](design-docs/GDD.md) | Diseño del juego y sus sistemas. |
+| [Technical Design Document](design-docs/TechnicalDesignDocument.md) | Arquitectura y decisiones técnicas. |
+| [Art Bible](design-docs/ArtBible.md) | Dirección artística y audiovisual. |
+| [Game Pitch](design-docs/GamePitch.md) | Presentación breve del concepto. |
 
 ## Directrices
 
@@ -19,9 +19,9 @@ Repositorio de referencia de Games of Tag para iniciar y documentar videojuegos.
 ## Inicio de un proyecto
 
 1. Crear el repositorio del juego e inicializar OpenSpec.
-2. Copiar las plantillas necesarias a `docs/` y registrar el commit de origen.
+2. Copiar las plantillas necesarias a `design-docs/` y registrar el commit de origen.
 3. Completar el pitch y el GDD progresivamente; registrar incertidumbres como pendientes.
-4. Mantener imágenes del juego en `docs/assets/`, junto a los documentos.
+4. Mantener imágenes del juego en `design-docs/assets/`, junto a los documentos.
 5. Traducir las decisiones aprobadas a especificaciones verificables antes de implementar.
 
 Las plantillas originales no se rellenan con información de un juego concreto. Cada juego conserva su propia copia y su historial.

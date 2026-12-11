@@ -12,7 +12,7 @@
 Guardar recursos junto a los documentos, por ejemplo:
 
 ```text
-docs/
+design-docs/
 ├── GDD.md
 ├── ArtBible.md
 └── assets/
