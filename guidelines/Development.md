@@ -38,3 +38,7 @@ El GDD es la referencia de intención, experiencia y reglas de diseño; OpenSpec
 ## Repositorios de videojuegos
 
 Copiar las plantillas necesarias desde el [Game Design Toolkit](https://github.com/diegosdlc/game-design-toolkit) y conservar su revisión de origen. Mantener código, pruebas, documentación y especificaciones versionados. Elegir el stack para cada proyecto según sus requisitos.
+
+## Arte 3D y previews desde tablet
+
+Para proyectos con arte 3D, aplicar el [pipeline Blender + Godot](BlenderAssetPipeline.md). Mantener previews por PR, fuentes editables, exportación GLB automatizada y pruebas web.

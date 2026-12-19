@@ -15,6 +15,7 @@ Repositorio de referencia de Games of Tag para iniciar y documentar videojuegos.
 
 - [Diseño de juegos](guidelines/GameDesign.md)
 - [Desarrollo con OpenSpec](guidelines/Development.md)
+- [Pipeline de arte 3D con Blender y Godot](guidelines/BlenderAssetPipeline.md)
 
 ## Inicio de un proyecto
 

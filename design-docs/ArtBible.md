@@ -59,3 +59,7 @@ Registrar herramientas, pipeline de exportación, presupuesto y criterios de ace
 ## 11. Decisiones y ejemplos
 
 Documentar ejemplos válidos y no válidos, excepciones y dudas abiertas.
+
+## Producción de modelos 3D (si aplica)
+
+Definir siluetas, escala, orientación, materiales, variantes por facción, referencias/licencias y criterios de aceptación visual. Identificar fuentes .blend manuales o generadores y revisión táctil en el taller de modelos.

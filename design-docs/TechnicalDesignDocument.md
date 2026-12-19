@@ -49,3 +49,7 @@ Pruebas unitarias, integración, juego, regresión y rendimiento; logs y diagnó
 ## 10. Trazabilidad OpenSpec
 
 Enlazar capacidades, propuestas, diseños y requisitos relevantes. No duplicar especificaciones normativas.
+
+## Pipeline de recursos 3D (si aplica)
+
+Documentar versión de Blender, fuente de verdad de cada modelo, exportación GLB, integración CI/Godot, presupuesto de geometría/texturas, fallback local, publicación y pruebas en navegador/tablet. Referencia: [pipeline 3D del toolkit](https://github.com/diegosdlc/game-design-toolkit/blob/main/guidelines/BlenderAssetPipeline.md).
