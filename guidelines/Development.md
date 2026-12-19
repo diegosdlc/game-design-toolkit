@@ -42,3 +42,7 @@ Copiar las plantillas necesarias desde el [Game Design Toolkit](https://github.c
 ## Arte 3D y previews desde tablet
 
 Para proyectos con arte 3D, aplicar el [pipeline Blender + Godot](BlenderAssetPipeline.md). Mantener previews por PR, fuentes editables, exportación GLB automatizada y pruebas web.
+
+## Política de ramas para cambios del propietario
+
+Por defecto, aplicar los cambios directamente a `main` mediante commits acotados, sin abrir PR salvo petición explícita del propietario. Las previews por PR siguen disponibles cuando se soliciten. Validar antes del commit cuando sea posible y comprobar CI después; no confundir un commit con una validación exitosa. No modificar las protecciones de ramas para eludir controles.

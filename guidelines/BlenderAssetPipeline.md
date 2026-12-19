@@ -4,11 +4,11 @@ Estándar para proyectos con recursos 3D; no obliga a incorporar Blender a juego
 
 ## Flujo
 1. Definir pieza, escala, orientación, silueta y concepto en Art Bible. Aprobar el concepto antes de producir.
-2. Versionar scripts Python de Blender o modelos manuales .blend en una rama y abrir PR.
+2. Versionar scripts Python de Blender o modelos manuales .blend en el repositorio. Usar `main` por defecto; abrir PR solo a petición del propietario.
 3. CI sin interfaz gráfica: instalar una versión registrada de Blender, ejecutar con --background --factory-startup --python-exit-code 1, guardar fuente editable y exportar GLB.
 4. Importar GLB en Godot antes de las pruebas/exportación web. Las escenas .tscn contienen pivotes, colisiones, anclajes y lógica; no duplicar reglas en el modelo.
-5. Publicar taller de modelos en la preview por PR (rotación, zoom, comparación y descarga GLB); probar también el juego web en tablet.
-6. Revisar visualmente, ejecutar pruebas y aprobar PR. La rama principal no se modifica sin revisión.
+5. Publicar taller de modelos en Pages (main o preview por PR cuando se solicite) (rotación, zoom, comparación y descarga GLB); probar también el juego web en tablet.
+6. Revisar visualmente, ejecutar pruebas y comprobar CI; si se solicita PR, aprobarla antes del merge.
 
 ## Convenciones
 - art/concepts/: referencias y licencias.
